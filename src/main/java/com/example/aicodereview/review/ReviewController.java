@@ -22,7 +22,7 @@ public class ReviewController {
 
     private final PmdAnalyzer analyzer;
 
-    // Spring hands us the teacher here
+    // Spring hands us the teacher here..
     public ReviewController(PmdAnalyzer analyzer) {
         this.analyzer = analyzer;
     }
